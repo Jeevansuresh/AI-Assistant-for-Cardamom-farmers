@@ -44,9 +44,7 @@ node_modules/
 # VSCode
 .vscode/
 
-# Static/Build
-static/
-templates/
+
 
 # Misc
 *.sqlite3
@@ -60,9 +58,7 @@ templates/
 *.7z
 
 # Ignore test/train/val image folders
-models/test/
-models/train/
-models/val/
+
 
 # Ignore large CSVs if needed
 # cardamom_*.csv
