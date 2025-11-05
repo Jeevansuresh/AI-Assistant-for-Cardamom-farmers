@@ -1,0 +1,9 @@
+flask
+twilio
+pandas
+tabulate
+requests
+torch
+torchvision
+timm
+Pillow

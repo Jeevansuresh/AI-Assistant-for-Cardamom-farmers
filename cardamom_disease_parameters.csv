@@ -1,0 +1,4 @@
+Disease,Temperature_Min,Temperature_Max,Optimal_Temp_Low,Optimal_Temp_High,Humidity_Minimum,Optimal_Humidity_Low,Optimal_Humidity_High,Rainfall_Trigger_7days,Risk_Seasons,Severity_Impact
+Cardamom Mosaic Virus Katte,10,35.0,22.0,32.0,75,80.0,95.0,50,"March, April, May, December, January, February",High - up to 100% yield loss in early infection
+Phyllosticta Leaf Spot,10,32.5,23.4,29.6,83,83.3,90.2,100,"June, July, August",Moderate - up to 50% crop loss
+Colletotrichum Leaf Blight,15,35.0,25.0,30.0,80,85.0,95.0,75,"April, May, June, July, August","High - Significant yield losses, especially in Sikkim"

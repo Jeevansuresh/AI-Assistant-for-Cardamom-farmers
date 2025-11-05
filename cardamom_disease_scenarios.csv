@@ -1,0 +1,10 @@
+scenario_id,risk_category,temp,humidity,rainfall,month,location,shade,plantation_age,previous_infection,soil_drainage,plant_spacing
+1,Very_High_Risk_Monsoon,26,90,150,July,Kerala_Idukki,50,Old_6plus_years,Katte_Previous_Year,Excellent,Sparse_2.5-3m
+2,Very_High_Risk_Pre_Monsoon,24,88,100,May,Kerala_Idukki,60,Mature_3-5_years,Multiple_Diseases,Excellent,Optimal_2m
+3,High_Risk_Transition,29,87,110,May,Kerala_Idukki,50,Young_1-2_years,Multiple_Diseases,Good,Optimal_2m
+4,High_Risk_Late_Monsoon,24,89,95,August,Kerala_Idukki,50,Old_6plus_years,,Good,Sparse_2.5-3m
+5,Moderate_Risk_Dry_Period,28,80,55,May,Kerala_Idukki,50,Young_1-2_years,Phyllosticta_Previous_Year,Fair,Dense_1-1.5m
+6,Low_Risk_Winter,21,72,30,January,Kerala_Idukki,55,Old_6plus_years,Katte_Previous_Year,Excellent,Dense_1-1.5m
+7,Very_Low_Risk_Cool_Dry,17,68,12,November,Kerala_Idukki,60,Old_6plus_years,Phyllosticta_Previous_Year,Poor,Sparse_2.5-3m
+8,Katte_Vector_Season_Dry,25,85,0,January,Kerala_Idukki,40,Young_1-2_years,,Poor,Optimal_2m
+9,Colletotrichum_Optimal_Conditions,29,93,160,June,Kerala_Idukki,55,Mature_3-5_years,Colletotrichum_Previous_Year,Excellent,Dense_1-1.5m

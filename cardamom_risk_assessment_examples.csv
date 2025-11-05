@@ -1,0 +1,16 @@
+Scenario,Temperature,Humidity,Rainfall_7days,Month,Disease,Risk_Score,Risk_Level,Risk_Factors_Count
+High Risk Monsoon,26.5,88,120,July,Cardamom Mosaic Virus Katte,75,Very High,3
+High Risk Monsoon,26.5,88,120,July,Phyllosticta Leaf Spot,90,Very High,4
+High Risk Monsoon,26.5,88,120,July,Colletotrichum Leaf Blight,90,Very High,4
+Moderate Risk Spring,22.0,75,30,March,Cardamom Mosaic Virus Katte,70,Very High,4
+Moderate Risk Spring,22.0,75,30,March,Phyllosticta Leaf Spot,15,Low,1
+Moderate Risk Spring,22.0,75,30,March,Colletotrichum Leaf Blight,15,Low,1
+Low Risk Winter,18.0,65,10,December,Cardamom Mosaic Virus Katte,40,Moderate,3
+Low Risk Winter,18.0,65,10,December,Phyllosticta Leaf Spot,15,Low,1
+Low Risk Winter,18.0,65,10,December,Colletotrichum Leaf Blight,15,Low,1
+Very High Risk Monsoon,30.0,95,200,August,Cardamom Mosaic Virus Katte,75,Very High,3
+Very High Risk Monsoon,30.0,95,200,August,Phyllosticta Leaf Spot,65,High,4
+Very High Risk Monsoon,30.0,95,200,August,Colletotrichum Leaf Blight,90,Very High,4
+Moderate Risk Pre-Monsoon,25.0,80,50,May,Cardamom Mosaic Virus Katte,100,Very High,5
+Moderate Risk Pre-Monsoon,25.0,80,50,May,Phyllosticta Leaf Spot,30,Moderate,1
+Moderate Risk Pre-Monsoon,25.0,80,50,May,Colletotrichum Leaf Blight,60,High,3

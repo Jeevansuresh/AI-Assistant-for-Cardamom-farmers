@@ -1,0 +1,49 @@
+Disease,Strategy_Type,Practice
+Cardamom Mosaic Virus Katte,Preventive Cultural,"Use only healthy, virus-free planting material"
+Cardamom Mosaic Virus Katte,Preventive Cultural,Regular surveillance and roguing of infected plants
+Cardamom Mosaic Virus Katte,Preventive Cultural,Remove infected plants immediately and burn/bury deeply
+Cardamom Mosaic Virus Katte,Preventive Cultural,Maintain 40-60% shade to reduce vector activity
+Cardamom Mosaic Virus Katte,Preventive Cultural,"Control weeds (Alpinia, Amomum, Curcuma, Colocasia) that serve as alternate hosts"
+Cardamom Mosaic Virus Katte,Biological Control,"Introduce natural predators of banana aphid (ladybugs, lacewings)"
+Cardamom Mosaic Virus Katte,Biological Control,Encourage beneficial insects through diverse plantings
+Cardamom Mosaic Virus Katte,Biological Control,Use sticky traps to monitor aphid populations
+Cardamom Mosaic Virus Katte,Chemical Control,Systemic insecticides for aphid control during peak season (Dec-May)
+Cardamom Mosaic Virus Katte,Chemical Control,Quinalphos 25% EC @ 120ml/100L when vector population is high
+Cardamom Mosaic Virus Katte,Chemical Control,Apply only when vector monitoring indicates threshold levels
+Cardamom Mosaic Virus Katte,Monitoring,Weekly surveillance for mosaic symptoms
+Cardamom Mosaic Virus Katte,Monitoring,Monitor aphid populations using sticky traps
+Cardamom Mosaic Virus Katte,Monitoring,RT-PCR testing of suspicious plants
+Cardamom Mosaic Virus Katte,Monitoring,Check for yellowish stripes on young leaves
+Phyllosticta Leaf Spot,Preventive Cultural,Improve air circulation by proper spacing (1.5-2m between plants)
+Phyllosticta Leaf Spot,Preventive Cultural,Reduce humidity by pruning and shade management
+Phyllosticta Leaf Spot,Preventive Cultural,Remove fallen leaves and infected plant debris
+Phyllosticta Leaf Spot,Preventive Cultural,Avoid overhead irrigation during humid periods
+Phyllosticta Leaf Spot,Preventive Cultural,Plant in well-drained areas to prevent waterlogging
+Phyllosticta Leaf Spot,Biological Control,Apply Trichoderma harzianum @ 5g/L as soil drench
+Phyllosticta Leaf Spot,Biological Control,Use Pseudomonas fluorescens @ 5ml/L for foliar spray
+Phyllosticta Leaf Spot,Biological Control,Potassium phosphonate @ 3ml/L to enhance plant resistance
+Phyllosticta Leaf Spot,Chemical Control,Mancozeb 0.2% spray before disease onset (March-April)
+Phyllosticta Leaf Spot,Chemical Control,Copper oxychloride 0.3% during humid conditions
+Phyllosticta Leaf Spot,Chemical Control,Propiconazole 0.1% when first symptoms appear
+Phyllosticta Leaf Spot,Chemical Control,Spray during dry weather for better efficacy
+Phyllosticta Leaf Spot,Monitoring,Monitor temperature (23-30°C) and humidity (>83%)
+Phyllosticta Leaf Spot,Monitoring,Check for small round/oval dull white spots on leaves
+Phyllosticta Leaf Spot,Monitoring,Watch for shot hole symptoms in advanced stages
+Phyllosticta Leaf Spot,Monitoring,Monitor weather forecasts for humid conditions
+Colletotrichum Leaf Blight,Preventive Cultural,Maintain proper plant spacing for air circulation
+Colletotrichum Leaf Blight,Preventive Cultural,Prune regularly during dry seasons to remove infected material
+Colletotrichum Leaf Blight,Preventive Cultural,Improve drainage to prevent waterlogging
+Colletotrichum Leaf Blight,Preventive Cultural,Remove and burn infected plant debris
+Colletotrichum Leaf Blight,Preventive Cultural,Avoid working in wet fields to prevent spread
+Colletotrichum Leaf Blight,Biological Control,Beauveria bassiana + Metarhizium anisopliae @ 5-10ml/L
+Colletotrichum Leaf Blight,Biological Control,Bacillus subtilis @ 5ml/L for soil application
+Colletotrichum Leaf Blight,Biological Control,Paecilomyces lilacinus for soil health improvement
+Colletotrichum Leaf Blight,Biological Control,"Potassium phosphonate @ 3ml/L thrice yearly (April, Sept, Dec)"
+Colletotrichum Leaf Blight,Chemical Control,Fosetyl Al 80% WP (Aliette) @ 2-3g/L foliar spray
+Colletotrichum Leaf Blight,Chemical Control,Azoxystrobin 23% SC @ 500ml/100L preventive spray
+Colletotrichum Leaf Blight,Chemical Control,Carbendazim 0.1% + Mancozeb 0.2% combination
+Colletotrichum Leaf Blight,Chemical Control,Apply before monsoon and during high humidity periods
+Colletotrichum Leaf Blight,Monitoring,Watch for water-soaked lesions on leaf margins/tips
+Colletotrichum Leaf Blight,Monitoring,Monitor for blackish-brown lesions with yellow halos
+Colletotrichum Leaf Blight,Monitoring,Check pseudostem for blackish-brown discoloration
+Colletotrichum Leaf Blight,Monitoring,"Monitor weather for warm, humid conditions (>80% RH, 25-30°C)"

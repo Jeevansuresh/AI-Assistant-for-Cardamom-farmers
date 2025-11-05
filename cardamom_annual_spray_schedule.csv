@@ -1,0 +1,13 @@
+Month,Disease_Focus,Treatment,Frequency
+January,Katte (Aphid Control),Quinalphos 25% EC @ 120ml/100L if aphids detected,"Monitor weekly, spray if needed"
+February,Katte (Aphid Control),Sticky traps + biological control,Weekly monitoring
+March,Phyllosticta Prevention,Mancozeb 0.2% preventive spray,Once at month start
+April,Colletotrichum Prevention,Fosetyl Al 2-3g/L + Potassium phosphonate,Before monsoon onset
+May,Pre-monsoon preparation,Beauveria bassiana + Metarhizium anisopliae,Fortnightly
+June,All diseases (High Risk),Combined fungicide + monitoring,Weekly spray + daily monitoring
+July,All diseases (Peak Risk),Systemic fungicides + cultural practices,Twice weekly
+August,All diseases (High Risk),Continue intensive management,Weekly
+September,Colletotrichum + Potassium phosphonate,Fosetyl Al + resistance booster,Fortnightly
+October,Post-monsoon cleanup,Sanitation + biological control,Once + monitoring
+November,Low risk monitoring,Trichoderma soil drench,Monthly
+December,Katte (Aphid season starts) + Potassium phosphonate,Resistance booster + vector monitoring,Monthly + weekly monitoring
